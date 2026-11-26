@@ -7,7 +7,7 @@ const multiplyValue = (value: number, multiplier?: number): number => {
 
 const processInput = (
   value: string | number | boolean,
-): string | number | boolean => {
+): string | number  => {
   if (typeof value === "string") {
     return value.trim().toLowerCase();
   } else if (typeof value === "number") {
